@@ -69,12 +69,3 @@ I am a **Computer Engineering** graduated from **Gazi University**, Ankara. I ha
 | **E-Mail Application** | Secure mail app using Identity and JWT. Implements **AI-based toxicity detection** for incoming emails. | ASP.NET Core MVC 9, MSSQL |
 | **Library Automation** | A UI application for managing library operations with a file-based database. | Java, Swing |
 | **Dormitory Registration** | A robust Windows desktop application for managing dormitory registrations. | C#, WinForms |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Arsalan7861&show_icons=true&theme=radical" height="180" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arsalan7861&layout=compact&theme=radical" height="180" alt="languages graph" />
-</div>
