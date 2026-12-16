@@ -18,9 +18,9 @@
 
 ### 👨‍💻 About Me
 
-I am a **Computer Engineering student** (4th Year) at **Gazi University**, Ankara. I have a keen interest in **Web Development** (both Backend and Frontend) and **Generative AI**. I am passionate about building applications using structured development methodologies like **DDD** and **Clean Architecture**.
+I am a **Computer Engineering** graduated from **Gazi University**, Ankara. I have a keen interest in **Web Development** (both Backend and Frontend) and **Generative AI**. I am passionate about building applications using structured development methodologies like **DDD** and **Clean Architecture**.
 
-- 🔭 I’m currently working on **Microservices, .NET 9, and LLM-based applications**.
+- 🔭 I’m currently working on **Microservices, .NET 9, and LLM-based applications**. Also working as a **FULL STACK DEVELOPER** in [**Optiway Solutions**](https://www.optiwaysolutions.com/).
 - 💼 I have done internships as a **Full Stack Developer** at [Eryaz Information Technologies Inc.](https://www.eryaz.com.tr/) and [**Optiway Solutions**](https://www.optiwaysolutions.com/).
 - 🗣️ **Languages:** Turkish (C1), English (B2), Persian (Native).
 
